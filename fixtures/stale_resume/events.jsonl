@@ -1,0 +1,2 @@
+{"schema_version":"1.0","artifact_type":"event","id":"event_stale_1","created_at":"2026-05-17T18:01:00Z","provenance":{"source":"fixture","actor":"worker-a"},"privacy_classification":"internal","event_type":"task_started","task_id":"task_stale","sequence":1}
+{"schema_version":"1.0","artifact_type":"event","id":"event_stale_2","created_at":"2026-05-17T18:10:00Z","provenance":{"source":"fixture","actor":"worker-b"},"privacy_classification":"internal","event_type":"contract_changed","task_id":"task_stale","sequence":2}

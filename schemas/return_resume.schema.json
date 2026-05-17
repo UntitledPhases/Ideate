@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agentic-sdlc/v1/return_resume.schema.json",
+  "title": "Agentic SDLC Return Resume",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["schema_version", "artifact_type", "id", "created_at", "provenance", "privacy_classification", "task_id", "handoff_id", "last_seen_event_id", "next_safe_action"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "artifact_type": { "const": "return_resume" },
+    "id": { "type": "string", "minLength": 1 },
+    "created_at": { "type": "string" },
+    "provenance": { "type": "object" },
+    "privacy_classification": { "enum": ["public", "internal", "sensitive", "secret", "forbidden"] },
+    "task_id": { "type": "string", "minLength": 1 },
+    "handoff_id": { "type": "string", "minLength": 1 },
+    "last_seen_event_id": { "type": "string", "minLength": 1 },
+    "next_safe_action": { "type": "string", "minLength": 1 }
+  }
+}
+

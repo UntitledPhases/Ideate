@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agentic-sdlc/v1/review_gate.schema.json",
+  "title": "Agentic SDLC Review Gate",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["schema_version", "artifact_type", "id", "created_at", "provenance", "privacy_classification", "task_id", "gate_type", "status", "required_evidence"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "artifact_type": { "const": "review_gate" },
+    "id": { "type": "string", "minLength": 1 },
+    "created_at": { "type": "string" },
+    "provenance": { "type": "object" },
+    "privacy_classification": { "enum": ["public", "internal", "sensitive", "secret", "forbidden"] },
+    "task_id": { "type": "string", "minLength": 1 },
+    "gate_type": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["pending", "passed", "failed", "waived"] },
+    "required_evidence": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "array", "items": { "type": "string" } }
+  }
+}
+

@@ -1,0 +1,1 @@
+{"schema_version":"1.0","artifact_type":"memory_candidate","id":"memory_valid_review_evidence","created_at":"2026-05-17T18:07:00Z","provenance":{"source":"fixture","actor":"reviewer"},"privacy_classification":"internal","summary":"Required review gates need explicit evidence before a task is considered resumable.","confidence":"high","evidence":["gate_valid_tests"]}

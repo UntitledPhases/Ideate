@@ -1,0 +1,1 @@
+{"schema_version":"1.0","artifact_type":"review_gate","id":"gate_missing_evidence","created_at":"2026-05-17T18:06:30Z","provenance":{"source":"fixture","actor":"reviewer"},"privacy_classification":"internal","task_id":"task_missing_evidence","gate_type":"evidence","status":"passed","required_evidence":["test_result"],"evidence":[]}

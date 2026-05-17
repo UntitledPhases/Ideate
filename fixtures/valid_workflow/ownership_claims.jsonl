@@ -1,0 +1,1 @@
+{"schema_version":"1.0","artifact_type":"ownership_claim","id":"claim_valid_worker_a","created_at":"2026-05-17T18:00:45Z","provenance":{"source":"fixture","actor":"orchestrator"},"privacy_classification":"internal","task_id":"task_valid_build","owner":"worker-a","paths":["src/agentic_sdlc/validator.py"],"coordination_id":"slice-validator"}

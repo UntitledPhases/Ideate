@@ -1,0 +1,1 @@
+{"schema_version":"1.0","artifact_type":"artifact","id":"artifact_stale_tests","created_at":"2026-05-17T18:05:00Z","provenance":{"source":"fixture","actor":"worker-a"},"privacy_classification":"internal","artifact_kind":"test_result","status":"passed","required":true,"command":"python -m unittest"}
