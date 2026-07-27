@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Sequence
 
 from .validator import ValidationReport, validate_workspace
+from .visualize import build_workflow_graph, render_json, render_mermaid, render_svg
 
 
 def _print_human(report: ValidationReport) -> None:
@@ -53,6 +54,12 @@ def build_parser() -> argparse.ArgumentParser:
         cmd = sub.add_parser(command)
         cmd.add_argument("workspace", type=Path)
         cmd.add_argument("--json", action="store_true", dest="as_json")
+    visualize = sub.add_parser("visualize")
+    visualize.add_argument("workspace", type=Path)
+    visualize.add_argument("--json", action="store_true", dest="as_json")
+    visualize.add_argument("--format", choices=("mermaid", "json", "svg"), default="mermaid")
+    visualize.add_argument("--view", choices=("readiness",), default="readiness")
+    visualize.add_argument("--output", type=Path)
     return parser
 
 
@@ -60,7 +67,21 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     report = validate_workspace(args.workspace)
 
-    if args.command == "review-plan":
+    if args.command == "visualize":
+        graph = build_workflow_graph(report, view=args.view)
+        output_format = "json" if args.as_json else args.format
+        if output_format == "json":
+            output = render_json(graph)
+        elif output_format == "svg":
+            output = render_svg(graph)
+        else:
+            output = render_mermaid(graph)
+        if args.output:
+            args.output.parent.mkdir(parents=True, exist_ok=True)
+            args.output.write_text(output, encoding="utf-8")
+        else:
+            print(output, end="")
+    elif args.command == "review-plan":
         _print_review_plan(report, args.as_json)
     elif args.as_json:
         print(json.dumps(report.to_dict(), indent=2))
@@ -68,4 +89,3 @@ def main(argv: Sequence[str] | None = None) -> int:
         _print_human(report)
 
     return 0 if report.valid else 1
-

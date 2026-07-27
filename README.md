@@ -50,6 +50,8 @@ python -m agentic_sdlc validate fixtures/valid_workflow
 python -m agentic_sdlc validate fixtures/privacy_violation
 python -m agentic_sdlc status fixtures/ownership_conflict
 python -m agentic_sdlc review-plan fixtures/missing_review_evidence
+python -m agentic_sdlc visualize fixtures/valid_workflow
+python -m agentic_sdlc visualize fixtures/valid_workflow --format svg --output workflow.svg
 ```
 
 Machine-readable output:
@@ -57,7 +59,30 @@ Machine-readable output:
 ```powershell
 $env:PYTHONPATH = "src"
 python -m agentic_sdlc validate fixtures/stale_resume --json
+python -m agentic_sdlc visualize fixtures/missing_review_evidence --json
 ```
+
+## Workflow Visualization
+
+`visualize` turns the same validated JSONL records into a deterministic workflow
+graph. The default output is Mermaid, so the result can be pasted into Markdown
+or rendered by tools that support Mermaid diagrams.
+
+```powershell
+$env:PYTHONPATH = "src"
+python -m agentic_sdlc visualize fixtures/valid_workflow
+python -m agentic_sdlc visualize fixtures/valid_workflow --format svg --output workflow.svg
+python -m agentic_sdlc visualize fixtures/missing_review_evidence --json
+```
+
+The graph is not a runtime trace. It is a read-only view of the workflow state:
+tasks, handoffs, events, resume packets, review gates, evidence, ownership, and
+validation findings. Invalid workspaces still render, but the command exits with
+`1` and labels failing records with stable `ASDLC###` rule IDs.
+
+SVG output is the minimal visual view: tasks are boxes, events are circles,
+review gates are diamonds, evidence artifacts are ellipses, and failures use red
+outlines with compact rule labels.
 
 Run tests:
 
@@ -99,4 +124,5 @@ Adapters can come later. First the workflow records need to be trustworthy.
 
 - [V1 spec](docs/v1-spec.md)
 - [Rule catalog](docs/rule-catalog.md)
+- [Visualization](docs/visualization.md)
 - [JSON Schemas](schemas/README.md)
