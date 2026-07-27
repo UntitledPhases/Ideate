@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100.0 1070.0" role="img">
+  <title>Agentic SDLC readiness graph: PASS</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <text x="32" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">PASS</text>
+  <text x="32" y="62" font-family="Arial, sans-serif" font-size="12" fill="#475569">evidence\visualize-readiness-workflow</text>
+  <path d="M 740.0 140.0 C 840.0 140.0, 840.0 250.0, 940.0 250.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 250.0 C 840.0 250.0, 840.0 140.0, 940.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 360.0 C 840.0 360.0, 840.0 360.0, 940.0 360.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 470.0 C 840.0 470.0, 840.0 470.0, 940.0 470.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 580.0 C 840.0 580.0, 840.0 140.0, 940.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 690.0 C 840.0 690.0, 840.0 140.0, 940.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 800.0 C 840.0 800.0, 840.0 580.0, 940.0 580.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 740.0 910.0 C 840.0 910.0, 840.0 140.0, 940.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 540.0 470.0 C 640.0 470.0, 640.0 140.0, 740.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 140.0 140.0 C 240.0 140.0, 240.0 140.0, 340.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 140.0 140.0 C 440.0 140.0, 440.0 140.0, 740.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 140.0 140.0 C 240.0 140.0, 240.0 140.0, 340.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 140.0 140.0 C 240.0 140.0, 240.0 140.0, 340.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 540.0 140.0, 540.0 140.0, 740.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 540.0 140.0, 540.0 140.0, 740.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 640.0 140.0, 640.0 140.0, 940.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 640.0 140.0, 640.0 250.0, 940.0 250.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 640.0 140.0, 640.0 360.0, 940.0 360.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 640.0 140.0, 640.0 470.0, 940.0 470.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 640.0 140.0, 640.0 580.0, 940.0 580.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 440.0 140.0, 440.0 140.0, 540.0 140.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 440.0 140.0, 440.0 250.0, 540.0 250.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 440.0 140.0, 440.0 360.0, 540.0 360.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 440.0 140.0, 440.0 470.0, 540.0 470.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 440.0 140.0, 440.0 580.0, 540.0 580.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <path d="M 340.0 140.0 C 440.0 140.0, 440.0 690.0, 540.0 690.0" fill="none" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.72" />
+  <g>
+    <title>task | task_visualize_readiness | Add deterministic workflow visualization</title>
+    <rect x="292.0" y="110.0" width="96" height="60" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+    <text x="340.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">T</text>
+  </g>
+  <g>
+    <title>handoff | handoff_visualize_readiness | Add a read-only visualization command that renders workflow records and valid...</title>
+    <rect x="92.0" y="110.0" width="96" height="60" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+    <text x="140.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">H</text>
+  </g>
+  <g>
+    <title>event | event_visualize_implementation | #4 implementation_completed</title>
+    <circle cx="540.0" cy="140.0" r="30" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" />
+    <text x="540.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">E4</text>
+  </g>
+  <g>
+    <title>event | event_visualize_research | #1 research_and_breadth_review</title>
+    <circle cx="540.0" cy="250.0" r="30" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" />
+    <text x="540.0" y="255.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">E1</text>
+  </g>
+  <g>
+    <title>event | event_visualize_reverse_pass | #3 plan_reverse_pass_resolved</title>
+    <circle cx="540.0" cy="360.0" r="30" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" />
+    <text x="540.0" y="365.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">E3</text>
+  </g>
+  <g>
+    <title>event | event_visualize_self_validation | #6 self_validation_passed</title>
+    <circle cx="540.0" cy="470.0" r="30" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" />
+    <text x="540.0" y="475.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">E6</text>
+  </g>
+  <g>
+    <title>event | event_visualize_system_analysis | #2 repo_system_analysis</title>
+    <circle cx="540.0" cy="580.0" r="30" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" />
+    <text x="540.0" y="585.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">E2</text>
+  </g>
+  <g>
+    <title>event | event_visualize_tests_passed | #5 tests_passed</title>
+    <circle cx="540.0" cy="690.0" r="30" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" />
+    <text x="540.0" y="695.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">E5</text>
+  </g>
+  <g>
+    <title>return_resume | resume_visualize_readiness_done | Use the visualize command to inspect real workflow records, then harden SOP-s...</title>
+    <rect x="692.0" y="110.0" width="96" height="60" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+    <text x="740.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">R</text>
+  </g>
+  <g>
+    <title>review_gate | gate_visualize_demo | demo_and_self_validation passed</title>
+    <polygon points="940.0,104.0 982.0,140.0 940.0,176.0 898.0,140.0" fill="#fef9c3" stroke="#a16207" stroke-width="2" />
+    <text x="940.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">G</text>
+  </g>
+  <g>
+    <title>review_gate | gate_visualize_implementation | implementation_review passed</title>
+    <polygon points="940.0,214.0 982.0,250.0 940.0,286.0 898.0,250.0" fill="#fef9c3" stroke="#a16207" stroke-width="2" />
+    <text x="940.0" y="255.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">G</text>
+  </g>
+  <g>
+    <title>review_gate | gate_visualize_privacy | privacy passed</title>
+    <polygon points="940.0,324.0 982.0,360.0 940.0,396.0 898.0,360.0" fill="#fef9c3" stroke="#a16207" stroke-width="2" />
+    <text x="940.0" y="365.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">G</text>
+  </g>
+  <g>
+    <title>review_gate | gate_visualize_research | research_system_analysis passed</title>
+    <polygon points="940.0,434.0 982.0,470.0 940.0,506.0 898.0,470.0" fill="#fef9c3" stroke="#a16207" stroke-width="2" />
+    <text x="940.0" y="475.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">G</text>
+  </g>
+  <g>
+    <title>review_gate | gate_visualize_tests | tests passed</title>
+    <polygon points="940.0,544.0 982.0,580.0 940.0,616.0 898.0,580.0" fill="#fef9c3" stroke="#a16207" stroke-width="2" />
+    <text x="940.0" y="585.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">G</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_code | implementation passed</title>
+    <ellipse cx="740.0" cy="140.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_invalid_demo | cli_output passed</title>
+    <ellipse cx="740.0" cy="250.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="255.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_privacy_scan | privacy_check passed</title>
+    <ellipse cx="740.0" cy="360.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="365.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_research | analysis passed</title>
+    <ellipse cx="740.0" cy="470.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="475.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_self_validation | validation_result passed</title>
+    <ellipse cx="740.0" cy="580.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="585.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_svg_demo | visual_output passed</title>
+    <ellipse cx="740.0" cy="690.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="695.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_tests | test_result passed</title>
+    <ellipse cx="740.0" cy="800.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="805.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>artifact | artifact_visualize_valid_demo | cli_output passed</title>
+    <ellipse cx="740.0" cy="910.0" rx="46" ry="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2" />
+    <text x="740.0" y="915.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">A</text>
+  </g>
+  <g>
+    <title>ownership_claim | ownership_visualize_main | codex-main-thread</title>
+    <rect x="92.0" y="110.0" width="96" height="60" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+    <text x="140.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">O</text>
+  </g>
+  <g>
+    <title>privacy_boundary | privacy_visualize_records | repo-local workflow evidence</title>
+    <rect x="92.0" y="110.0" width="96" height="60" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+    <text x="140.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">P</text>
+  </g>
+  <rect x="32" y="1012.0" width="12" height="12" fill="#e8f5e9" stroke="#2e7d32" />
+  <text x="50" y="1022.0" font-family="Arial, sans-serif" font-size="11" fill="#334155">valid</text>
+  <rect x="98" y="1012.0" width="12" height="12" fill="#ffebee" stroke="#c62828" />
+  <text x="116" y="1022.0" font-family="Arial, sans-serif" font-size="11" fill="#334155">error</text>
+  <circle cx="176" cy="1018.0" r="6" fill="#eef2ff" stroke="#4f46e5" />
+  <text x="190" y="1022.0" font-family="Arial, sans-serif" font-size="11" fill="#334155">event</text>
+  <polygon points="252,1012.0 264,1018.0 252,1024.0 240,1018.0" fill="#fef9c3" stroke="#a16207" />
+  <text x="272" y="1022.0" font-family="Arial, sans-serif" font-size="11" fill="#334155">gate</text>
+</svg>

@@ -51,6 +51,7 @@ Published schema files live in `schemas/`.
 agentic-sdlc validate <workspace> [--json]
 agentic-sdlc status <workspace> [--json]
 agentic-sdlc review-plan <workspace> [--json]
+agentic-sdlc visualize <workspace> [--json] [--format mermaid|json|svg] [--output PATH]
 ```
 
 All commands are offline and read-only.
@@ -79,6 +80,8 @@ V1 is acceptable when:
 - `validate` fails every invalid fixture with stable rule IDs.
 - `status` summarizes task counts, review gates, handoff readiness, stale resumes, and ownership conflicts.
 - `review-plan` explains what evidence is missing for review gates.
+- `visualize` renders the workflow as deterministic JSON, Mermaid, or SVG,
+  including validation state and stable `ASDLC###` findings.
 - output is available as human text and JSON.
 - test coverage includes positive and negative fixtures for every advertised invariant.
 - no command runs agents, writes to GitHub, starts watchers, promotes memory, or scans broad folders.
@@ -90,6 +93,7 @@ V1 is acceptable when:
 - MCP integration
 - scheduled watchers
 - dashboard UI
+- live runtime progress visualization
 - vector memory
 - automatic durable memory promotion
 - cross-device bus automation
